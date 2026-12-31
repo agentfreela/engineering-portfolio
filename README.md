@@ -13,6 +13,7 @@ All of these are our own studies, and none of them is client work.
   <tr>
     <td width="33%" align="center"><a href="#vibration-sensor"><img src="vibration-sensor/thumb.webp" alt="A dark five sided sensor, alone and mounted on a machine"><br>Vibration sensor</a></td>
     <td width="33%" align="center"><a href="#wall-hook"><img src="wall-hook/thumb.webp" alt="Line drawing of a wall hook with numbered parts"><br>Wall hook</a></td>
+    <td width="33%" align="center"><a href="#bed-assembly-manual"><img src="bed-assembly-manual/thumb.webp" alt="Line drawing of a bed frame that takes its slatted base"><br>Bed assembly manual</a></td>
   </tr>
 </table>
 
@@ -90,6 +91,16 @@ Two housings for a wireless vibration sensor, both with a 10 mm stainless steel 
 Line drawings in the style of a patent, with five figures on two sheets. The same numbers follow the five parts from the assembled hook to the exploded view.
 
 **[Drawing](wall-hook/wall-hook.pdf)**
+
+### Bed assembly manual
+
+<p>
+  <a href="bed-assembly-manual/bed-assembly-manual.png"><img width="100%" src="bed-assembly-manual/bed-assembly-manual.png" alt="Assembly page of a bed with parts, hardware and four steps"></a>
+</p>
+
+One A4 page to put together an upholstered bed of 1600 × 2000 mm, with six parts, the hardware at full size, the tools and four steps. It works almost without words, so the same page serves several countries. ORLA is a brand we made up for the study.
+
+**[Drawing](bed-assembly-manual/bed-assembly-manual.png)**
 
 ## What we make
 
