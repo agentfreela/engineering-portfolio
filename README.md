@@ -15,6 +15,9 @@ All of these are our own studies, and none of them is client work.
     <td width="33%" align="center"><a href="#wall-hook"><img src="wall-hook/thumb.webp" alt="Line drawing of a wall hook with numbered parts"><br>Wall hook</a></td>
     <td width="33%" align="center"><a href="#bed-assembly-manual"><img src="bed-assembly-manual/thumb.webp" alt="Line drawing of a bed frame that takes its slatted base"><br>Bed assembly manual</a></td>
   </tr>
+  <tr>
+    <td width="33%" align="center"><a href="#courtyard-20"><img src="courtyard-20/thumb.webp" alt="An open courtyard with an olive tree and shops on two floors"><br>Courtyard 20</a></td>
+  </tr>
 </table>
 
 ## Mechanical and product
@@ -101,6 +104,23 @@ Line drawings in the style of a patent, with five figures on two sheets. The sam
 One A4 page to put together an upholstered bed of 1600 × 2000 mm, with six parts, the hardware at full size, the tools and four steps. It works almost without words, so the same page serves several countries. ORLA is a brand we made up for the study.
 
 **[Drawing](bed-assembly-manual/bed-assembly-manual.png)**
+
+## Architecture
+
+### Courtyard 20
+
+<p>
+  <a href="courtyard-20/street-front.webp"><img width="100%" src="courtyard-20/street-front.webp" alt="Street front with two glazed shops, a stone entrance and a café terrace above"></a>
+</p>
+
+A shopping court on two floors, for a plot of 20 × 20 m. Nine shops and a 72 m² café sit around an open courtyard of 42 m², with one olive tree and a straight oak stair. The materials are travertine, oak and clear glass.
+
+**[Drawing](courtyard-20/plans.webp)**
+
+<p>
+  <a href="courtyard-20/courtyard.webp"><img width="49%" src="courtyard-20/courtyard.webp" alt="The courtyard with the olive tree, the stair and the gallery"></a>
+  <a href="courtyard-20/plans.webp"><img width="49%" src="courtyard-20/plans.webp" alt="Ground floor and first floor plans with sizes"></a>
+</p>
 
 ## What we make
 
