@@ -8,6 +8,7 @@ All of these are our own studies, and none of them is client work.
   <tr>
     <td width="33%" align="center"><a href="#lifting-table"><img src="lifting-table/thumb.webp" alt="A small lifting table with three plates, a handwheel and a screw"><br>Lifting table</a></td>
     <td width="33%" align="center"><a href="#heat-exchanger"><img src="heat-exchanger/thumb.webp" alt="A blue horizontal heat exchanger on two saddles"><br>Heat exchanger</a></td>
+    <td width="33%" align="center"><a href="#resistor-decoder"><img src="resistor-decoder/thumb.webp" alt="A giant blue resistor with colored bands on a white base"><br>Resistor decoder</a></td>
   </tr>
 </table>
 
@@ -45,6 +46,20 @@ A shell and tube water cooler for 800 kW, type TEMA AEM 489-3048. Process water 
   <a href="heat-exchanger/half-section.webp"><img width="32.4%" src="heat-exchanger/half-section.webp" alt="Half section that shows the tubes, the baffles and the pass partitions"></a>
   <a href="heat-exchanger/exploded-view.webp"><img width="32.4%" src="heat-exchanger/exploded-view.webp" alt="Exploded view with a parts list"></a>
   <a href="heat-exchanger/data-sheet.webp"><img width="32.4%" src="heat-exchanger/data-sheet.webp" alt="Thermal and mechanical data sheet with the tube layout"></a>
+</p>
+
+### Resistor decoder
+
+<p>
+  <a href="resistor-decoder/resistor-decoder.webp"><img width="100%" src="resistor-decoder/resistor-decoder.webp" alt="Giant resistor on a breadboard base, with numbers on four colored bands"></a>
+</p>
+
+A giant resistor that reads the small ones for you. Turn the four bands to the colors of your part and read the value along the black marks, so yellow, violet, red and gold give 4.7 kΩ at 5%. We drew every part to print flat and without supports.
+
+**[Turn it in 3D](resistor-decoder/resistor-decoder.stl)**
+
+<p>
+  <a href="resistor-decoder/close-up.webp"><img width="100%" src="resistor-decoder/close-up.webp" alt="Close view of the bands, with the numbers set into each color"></a>
 </p>
 
 ## What we make
