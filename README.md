@@ -10,6 +10,9 @@ All of these are our own studies, and none of them is client work.
     <td width="33%" align="center"><a href="#heat-exchanger"><img src="heat-exchanger/thumb.webp" alt="A blue horizontal heat exchanger on two saddles"><br>Heat exchanger</a></td>
     <td width="33%" align="center"><a href="#resistor-decoder"><img src="resistor-decoder/thumb.webp" alt="A giant blue resistor with colored bands on a white base"><br>Resistor decoder</a></td>
   </tr>
+  <tr>
+    <td width="33%" align="center"><a href="#vibration-sensor"><img src="vibration-sensor/thumb.webp" alt="A dark five sided sensor, alone and mounted on a machine"><br>Vibration sensor</a></td>
+  </tr>
 </table>
 
 ## Mechanical and product
@@ -60,6 +63,20 @@ A giant resistor that reads the small ones for you. Turn the four bands to the c
 
 <p>
   <a href="resistor-decoder/close-up.webp"><img width="100%" src="resistor-decoder/close-up.webp" alt="Close view of the bands, with the numbers set into each color"></a>
+</p>
+
+### Vibration sensor
+
+<p>
+  <a href="vibration-sensor/prow.webp"><img width="100%" src="vibration-sensor/prow.webp" alt="Prow, a five sided sensor with a sloped top, alone and mounted on a machine"></a>
+</p>
+
+Two housings for a wireless vibration sensor, both with a 10 mm stainless steel base and a body in glass filled nylon. Prow is 35 × 70 mm with five faces, and its top drops 9 mm so the light faces the technician. Twist is 35 × 68 mm, and its eight faces turn 45° from the base to the top.
+
+<p>
+  <a href="vibration-sensor/prow-views.webp"><img width="32.4%" src="vibration-sensor/prow-views.webp" alt="Prow from the side, at an angle and from the top, with sizes and materials"></a>
+  <a href="vibration-sensor/twist.webp"><img width="32.4%" src="vibration-sensor/twist.webp" alt="Twist, an eight sided sensor with turned faces, alone and mounted on a machine"></a>
+  <a href="vibration-sensor/twist-views.webp"><img width="32.4%" src="vibration-sensor/twist-views.webp" alt="Twist from the side, at an angle and from the top, with sizes and materials"></a>
 </p>
 
 ## What we make
