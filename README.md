@@ -18,6 +18,7 @@ All of these are our own studies, and none of them is client work.
   <tr>
     <td width="33%" align="center"><a href="#courtyard-20"><img src="courtyard-20/thumb.webp" alt="An open courtyard with an olive tree and shops on two floors"><br>Courtyard 20</a></td>
     <td width="33%" align="center"><a href="#split-level-home"><img src="split-level-home/thumb.webp" alt="A dark house on a hill joined to a lower shed with three doors"><br>Split-level home</a></td>
+    <td width="33%" align="center"><a href="#carousel"><img src="carousel/thumb.webp" alt="A golden merry-go-round that turns with white horses under lit bulbs"><br>Carousel</a></td>
   </tr>
 </table>
 
@@ -137,6 +138,20 @@ A five bedroom house on the upper ground, joined to a shed with three bays that 
   <a href="split-level-home/floor-plan.png"><img width="32.4%" src="split-level-home/floor-plan.png" alt="Floor plan of the house and the shed with the stair between them"></a>
   <a href="split-level-home/upper-level.png"><img width="32.4%" src="split-level-home/upper-level.png" alt="Upper level plan with a straight hall from the front door to the shed"></a>
   <a href="split-level-home/elevations.png"><img width="32.4%" src="split-level-home/elevations.png" alt="South and west elevations and a section through the stair"></a>
+</p>
+
+## 3D animation
+
+### Carousel
+
+<p>
+  <a href="carousel/carousel.webp"><img width="100%" src="carousel/carousel.webp" alt="Golden merry-go-round with white horses, painted panels and rows of lit bulbs"></a>
+</p>
+
+A merry-go-round that turns in a six second loop with no visible seam. Two rows of horses rise and fall, the bulbs chase each other around the canopy, and a small band organ sits at the center.
+
+<p>
+  <a href="carousel/turning.webp"><img width="100%" src="carousel/turning.webp" alt="The merry-go-round in motion"></a>
 </p>
 
 ## What we make
