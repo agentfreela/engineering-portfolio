@@ -17,6 +17,7 @@ All of these are our own studies, and none of them is client work.
   </tr>
   <tr>
     <td width="33%" align="center"><a href="#courtyard-20"><img src="courtyard-20/thumb.webp" alt="An open courtyard with an olive tree and shops on two floors"><br>Courtyard 20</a></td>
+    <td width="33%" align="center"><a href="#split-level-home"><img src="split-level-home/thumb.webp" alt="A dark house on a hill joined to a lower shed with three doors"><br>Split-level home</a></td>
   </tr>
 </table>
 
@@ -120,6 +121,22 @@ A shopping court on two floors, for a plot of 20 × 20 m. Nine shops and a 72 m�
 <p>
   <a href="courtyard-20/courtyard.webp"><img width="49%" src="courtyard-20/courtyard.webp" alt="The courtyard with the olive tree, the stair and the gallery"></a>
   <a href="courtyard-20/plans.webp"><img width="49%" src="courtyard-20/plans.webp" alt="Ground floor and first floor plans with sizes"></a>
+</p>
+
+### Split-level home
+
+<p>
+  <a href="split-level-home/overview.webp"><img width="100%" src="split-level-home/overview.webp" alt="The house on the upper ground and the shed one level lower, with a key plan"></a>
+</p>
+
+A five bedroom house on the upper ground, joined to a shed with three bays that sits 3 m lower. A stair with 17 risers links the two levels, and a sixth bedroom can go in the corner of the shed. These sheets are different studies of the same house, so the sizes change from one to the next.
+
+**[Floor plan](split-level-home/floor-plan.png)** · [Upper level](split-level-home/upper-level.png) · [Elevations](split-level-home/elevations.png)
+
+<p>
+  <a href="split-level-home/floor-plan.png"><img width="32.4%" src="split-level-home/floor-plan.png" alt="Floor plan of the house and the shed with the stair between them"></a>
+  <a href="split-level-home/upper-level.png"><img width="32.4%" src="split-level-home/upper-level.png" alt="Upper level plan with a straight hall from the front door to the shed"></a>
+  <a href="split-level-home/elevations.png"><img width="32.4%" src="split-level-home/elevations.png" alt="South and west elevations and a section through the stair"></a>
 </p>
 
 ## What we make
