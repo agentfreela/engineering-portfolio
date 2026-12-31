@@ -7,6 +7,7 @@ All of these are our own studies, and none of them is client work.
 <table>
   <tr>
     <td width="33%" align="center"><a href="#lifting-table"><img src="lifting-table/thumb.webp" alt="A small lifting table with three plates, a handwheel and a screw"><br>Lifting table</a></td>
+    <td width="33%" align="center"><a href="#heat-exchanger"><img src="heat-exchanger/thumb.webp" alt="A blue horizontal heat exchanger on two saddles"><br>Heat exchanger</a></td>
   </tr>
 </table>
 
@@ -29,6 +30,22 @@ A handwheel on a Tr16×4 screw raises the 200 × 100 mm table by 50 mm, from 170
 The table plate has its own manufacturing drawing, with the fits, the tolerances and the hole pattern.
 
 **[Turn the plate in 3D](lifting-table/table-plate.stl)** · [STEP file](lifting-table/table-plate.step) · [Drawing](lifting-table/table-plate-drawing.png)
+
+### Heat exchanger
+
+<p>
+  <a href="heat-exchanger/heat-exchanger.webp"><img width="100%" src="heat-exchanger/heat-exchanger.webp" alt="Heat exchanger with every nozzle, flange and saddle labeled"></a>
+</p>
+
+A shell and tube water cooler for 800 kW, type TEMA AEM 489-3048. Process water goes from 65 to 45 °C in the shell, while cooling tower water makes four passes through 286 tubes. The STEP file holds 599 named solids, from the shell to the nuts.
+
+**[Turn it in 3D](heat-exchanger/heat-exchanger.stl)** · [Half section in 3D](heat-exchanger/heat-exchanger-half-section.stl) · [STEP file](heat-exchanger/HX-AEM-489-3048.step) · [Data sheet](heat-exchanger/data-sheet.webp)
+
+<p>
+  <a href="heat-exchanger/half-section.webp"><img width="32.4%" src="heat-exchanger/half-section.webp" alt="Half section that shows the tubes, the baffles and the pass partitions"></a>
+  <a href="heat-exchanger/exploded-view.webp"><img width="32.4%" src="heat-exchanger/exploded-view.webp" alt="Exploded view with a parts list"></a>
+  <a href="heat-exchanger/data-sheet.webp"><img width="32.4%" src="heat-exchanger/data-sheet.webp" alt="Thermal and mechanical data sheet with the tube layout"></a>
+</p>
 
 ## What we make
 
