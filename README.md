@@ -12,6 +12,7 @@ All of these are our own studies, and none of them is client work.
   </tr>
   <tr>
     <td width="33%" align="center"><a href="#vibration-sensor"><img src="vibration-sensor/thumb.webp" alt="A dark five sided sensor, alone and mounted on a machine"><br>Vibration sensor</a></td>
+    <td width="33%" align="center"><a href="#wall-hook"><img src="wall-hook/thumb.webp" alt="Line drawing of a wall hook with numbered parts"><br>Wall hook</a></td>
   </tr>
 </table>
 
@@ -78,6 +79,17 @@ Two housings for a wireless vibration sensor, both with a 10 mm stainless steel 
   <a href="vibration-sensor/twist.webp"><img width="32.4%" src="vibration-sensor/twist.webp" alt="Twist, an eight sided sensor with turned faces, alone and mounted on a machine"></a>
   <a href="vibration-sensor/twist-views.webp"><img width="32.4%" src="vibration-sensor/twist-views.webp" alt="Twist from the side, at an angle and from the top, with sizes and materials"></a>
 </p>
+
+### Wall hook
+
+<p>
+  <a href="wall-hook/sheet-1.png"><img width="49%" src="wall-hook/sheet-1.png" alt="Sheet 1 with the hook at an angle, from the front and from the side"></a>
+  <a href="wall-hook/sheet-2.png"><img width="49%" src="wall-hook/sheet-2.png" alt="Sheet 2 with the hook from the top and exploded"></a>
+</p>
+
+Line drawings in the style of a patent, with five figures on two sheets. The same numbers follow the five parts from the assembled hook to the exploded view.
+
+**[Drawing](wall-hook/wall-hook.pdf)**
 
 ## What we make
 
